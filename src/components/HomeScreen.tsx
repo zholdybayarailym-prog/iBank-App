@@ -25,7 +25,7 @@ interface HomeScreenProps {
   onNavigateToPayBills?: () => void;
   onNavigateToSaveOnline?: () => void;
   onNavigateToBeneficiary?: () => void;
-  onNavigateToCreditCard?: () => void; // <-- Несие картасына бағыттау қосылды
+  onNavigateToCreditCard?: () => void; 
 }
 
 export default function HomeScreen({ 
@@ -43,7 +43,7 @@ export default function HomeScreen({
   onNavigateToPayBills,
   onNavigateToSaveOnline,
   onNavigateToBeneficiary,
-  onNavigateToCreditCard, // <-- Қабылданды
+  onNavigateToCreditCard, 
 }: HomeScreenProps) {
   return (
     <View style={styles.container}>
